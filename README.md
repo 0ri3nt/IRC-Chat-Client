@@ -1,4 +1,4 @@
-# ChudChat
+# IRC-Chat
 
 A simplified IRC-like chat system implemented in Python using raw sockets.
 
